@@ -1,0 +1,876 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>牛视网tv_牛视网tv高清影视平台_牛视网tv在线影视观看</title>
+<meta name="description" content="牛视网tv是专注高清影视与在线视频内容的综合平台，提供影视资讯、片单解析、观影指南与会员服务，为观众带来清晰流畅的观看体验。">
+<meta name="keywords" content="牛视网tv,高清影视,在线影视,影视平台,观影指南">
+<link rel="canonical" href="https://www.niushitv.example.com/">
+<meta property="og:title" content="牛视网tv_牛视网tv高清影视平台_牛视网tv在线影视观看">
+<meta property="og:description" content="牛视网tv是专注高清影视与在线视频内容的综合平台，提供影视资讯、片单解析、观影指南与会员服务。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+  :root{
+    --brand-deep:#123a5c;
+    --brand:#1f6fb2;
+    --brand-light:#3d9bd8;
+    --accent:#e8a33d;
+    --accent-soft:#fdf3e2;
+    --ink:#1b2733;
+    --ink-soft:#4a5a6a;
+    --line:#dbe4ec;
+    --bg:#f4f8fb;
+    --card:#ffffff;
+    --radius:14px;
+    --shadow:0 6px 24px rgba(18,58,92,.09);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:16px;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:var(--brand);text-decoration:none;transition:color .2s}
+  a:hover,a:focus-visible{color:var(--accent);outline:none}
+  ul{list-style:none}
+  .wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 1.15rem}
+  .skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:999}
+  .skip:focus{left:1rem;top:1rem}
+
+  /* ---------- header ---------- */
+  header.site{
+    position:sticky;top:0;z-index:80;
+    background:rgba(255,255,255,.94);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .bar{display:flex;align-items:center;gap:1rem;min-height:64px;flex-wrap:wrap}
+  .logo{
+    font-size:1.35rem;font-weight:800;letter-spacing:.02em;
+    color:var(--brand-deep);display:flex;align-items:center;gap:.45rem;white-space:nowrap;
+  }
+  .logo .mark{
+    width:34px;height:34px;border-radius:9px;display:grid;place-items:center;
+    background:linear-gradient(135deg,var(--brand),var(--brand-light));
+    color:#fff;font-size:.95rem;font-weight:700;letter-spacing:0;
+  }
+  nav.main{margin-left:auto}
+  nav.main ul{display:flex;gap:.3rem;flex-wrap:wrap}
+  nav.main a{
+    display:block;padding:.45rem .7rem;border-radius:8px;
+    color:var(--ink-soft);font-size:.94rem;font-weight:500;
+  }
+  nav.main a:hover,nav.main a:focus-visible{background:var(--accent-soft);color:var(--brand-deep)}
+  nav.main a.active{color:var(--brand-deep);background:#e8f2fa}
+  .menu-btn{
+    display:none;border:1px solid var(--line);background:#fff;border-radius:9px;
+    font-size:1.05rem;padding:.42rem .7rem;color:var(--brand-deep);cursor:pointer;margin-left:auto;
+  }
+  .menu-btn:focus-visible{outline:2px solid var(--brand-light);outline-offset:2px}
+
+  /* ---------- hero ---------- */
+  .hero{
+    background:linear-gradient(150deg,#0f3557 0%,#1f6fb2 62%,#3d9bd8 100%);
+    color:#fff;padding:3.2rem 0 2.8rem;position:relative;overflow:hidden;
+  }
+  .hero::after{
+    content:"";position:absolute;right:-8%;top:-30%;width:46vw;height:46vw;max-width:560px;max-height:560px;
+    border-radius:50%;background:rgba(255,255,255,.07);
+  }
+  .hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center}
+  .hero h1{font-size:clamp(1.6rem,3.4vw,2.5rem);line-height:1.35;font-weight:800;letter-spacing:.01em}
+  .hero h1 em{font-style:normal;color:#ffd98a}
+  .hero p.lead{margin-top:.9rem;font-size:1rem;color:#e3eef8;max-width:36em}
+  .hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.2rem}
+  .hero-tags span{
+    font-size:.82rem;padding:.28rem .7rem;border-radius:999px;
+    background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.26);
+  }
+  .hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.5rem}
+  .btn{
+    display:inline-block;padding:.68rem 1.25rem;border-radius:10px;font-weight:600;font-size:.95rem;
+    cursor:pointer;border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s;
+  }
+  .btn:active{transform:translateY(1px)}
+  .btn-primary{background:var(--accent);color:#3a2503;box-shadow:0 6px 18px rgba(232,163,61,.35)}
+  .btn-primary:hover,.btn-primary:focus-visible{background:#f2b355;color:#2d1c02}
+  .btn-ghost{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.5);color:#fff}
+  .btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(255,255,255,.2);color:#fff}
+  .hero-card{
+    background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);
+    border-radius:var(--radius);padding:1.2rem;backdrop-filter:blur(4px);
+  }
+  .hero-card h2{font-size:1rem;color:#ffd98a;margin-bottom:.7rem;font-weight:700}
+  .hero-card li{
+    display:flex;justify-content:space-between;gap:1rem;
+    font-size:.9rem;color:#e6f0f9;padding:.42rem 0;border-bottom:1px dashed rgba(255,255,255,.18);
+  }
+  .hero-card li:last-child{border-bottom:0}
+  .hero-card li b{color:#fff;font-weight:600}
+
+  /* ---------- section base ---------- */
+  section{padding:3rem 0}
+  section:nth-of-type(even){background:#fff}
+  .sec-head{max-width:720px;margin-bottom:2rem}
+  .sec-head .kicker{
+    display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.12em;
+    color:var(--brand);background:#e8f2fa;padding:.24rem .68rem;border-radius:999px;margin-bottom:.65rem;
+    text-transform:uppercase;
+  }
+  h2{font-size:clamp(1.3rem,2.4vw,1.75rem);color:var(--brand-deep);line-height:1.4;letter-spacing:.01em}
+  h3{font-size:1.08rem;color:var(--brand-deep);margin-bottom:.45rem}
+  .sec-head p{margin-top:.6rem;color:var(--ink-soft);font-size:.97rem}
+
+  /* ---------- grid cards ---------- */
+  .grid{display:grid;gap:1.3rem}
+  .g3{grid-template-columns:repeat(3,1fr)}
+  .g2{grid-template-columns:repeat(2,1fr)}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s,border-color .22s;
+    display:flex;flex-direction:column;
+  }
+  .card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:0 14px 32px rgba(18,58,92,.16);border-color:#bcd6e9}
+  .card .thumb{aspect-ratio:16/9;overflow:hidden;background:#dce8f2}
+  .card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+  .card:hover .thumb img{transform:scale(1.05)}
+  .card .body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.4rem;flex:1}
+  .card .body p{font-size:.9rem;color:var(--ink-soft)}
+  .tag{
+    align-self:flex-start;font-size:.74rem;font-weight:600;color:var(--brand-deep);
+    background:#e8f2fa;padding:.16rem .55rem;border-radius:6px;
+  }
+  .card .meta{font-size:.8rem;color:#7b8b9a;margin-top:auto;padding-top:.5rem}
+
+  /* ---------- filter ---------- */
+  .filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;align-items:center;margin-bottom:1.5rem}
+  .filter-bar button{
+    font-size:.86rem;padding:.42rem .9rem;border-radius:999px;cursor:pointer;
+    border:1px solid var(--line);background:#fff;color:var(--ink-soft);transition:all .18s;
+  }
+  .filter-bar button:hover{border-color:var(--brand-light);color:var(--brand)}
+  .filter-bar button.on{background:var(--brand);border-color:var(--brand);color:#fff}
+  .filter-bar button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+  .search-box{
+    margin-left:auto;display:flex;align-items:center;gap:.4rem;border:1px solid var(--line);
+    border-radius:999px;padding:.3rem .35rem .3rem .9rem;background:#fff;
+  }
+  .search-box input{
+    border:0;outline:0;font-size:.9rem;min-width:9rem;background:transparent;color:var(--ink);
+    font-family:inherit;padding:.2rem 0;
+  }
+  .search-box input::placeholder{color:#9aa9b7}
+  .search-box button{
+    border:0;background:var(--brand);color:#fff;border-radius:999px;padding:.32rem .8rem;
+    font-size:.84rem;cursor:pointer;font-family:inherit;
+  }
+  .search-box button:hover{background:var(--brand-deep)}
+  .empty-tip{
+    display:none;text-align:center;color:var(--ink-soft);font-size:.94rem;
+    padding:2rem 1rem;border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+  }
+  .empty-tip.show{display:block}
+
+  /* ---------- tabs / accordion ---------- */
+  .faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.75rem;overflow:hidden}
+  .faq-q{
+    width:100%;text-align:left;background:transparent;border:0;cursor:pointer;
+    padding:.95rem 1.1rem;font-size:.98rem;font-weight:600;color:var(--brand-deep);
+    display:flex;justify-content:space-between;gap:1rem;font-family:inherit;line-height:1.5;
+  }
+  .faq-q:hover{background:#f4f9fd}
+  .faq-q:focus-visible{outline:2px solid var(--brand-light);outline-offset:-2px}
+  .faq-q .ico{color:var(--brand);transition:transform .25s;font-weight:700;flex:none}
+  .faq-item.open .faq-q .ico{transform:rotate(45deg)}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+  .faq-a p{padding:0 1.1rem 1rem;font-size:.92rem;color:var(--ink-soft)}
+
+  /* ---------- stats ---------- */
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center}
+  .stat{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem .8rem;
+    box-shadow:var(--shadow);
+  }
+  .stat b{display:block;font-size:clamp(1.4rem,3vw,2rem);color:var(--brand);line-height:1.2}
+  .stat span{font-size:.85rem;color:var(--ink-soft)}
+
+  /* ---------- article / list ---------- */
+  .art-list{display:grid;gap:1.1rem}
+  .art{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem 1.25rem;
+    box-shadow:var(--shadow);display:grid;grid-template-columns:104px 1fr;gap:1.1rem;align-items:start;
+  }
+  .art .date{
+    text-align:center;background:#eef6fc;border-radius:10px;padding:.6rem .3rem;color:var(--brand-deep);
+  }
+  .art .date b{display:block;font-size:1.3rem;line-height:1.1}
+  .art .date span{font-size:.76rem;color:var(--ink-soft)}
+  .art p{font-size:.9rem;color:var(--ink-soft);margin-top:.3rem}
+  .art .row-actions{display:flex;gap:.9rem;margin-top:.7rem;flex-wrap:wrap;align-items:center}
+  .mini-btn{
+    border:1px solid var(--line);background:#fff;border-radius:999px;padding:.28rem .75rem;
+    font-size:.82rem;color:var(--ink-soft);cursor:pointer;font-family:inherit;
+    display:inline-flex;align-items:center;gap:.3rem;transition:all .18s;
+  }
+  .mini-btn:hover{border-color:var(--brand-light);color:var(--brand)}
+  .mini-btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+  .mini-btn.liked{background:#fdeaea;border-color:#f0b4b4;color:#c4433a}
+  .mini-btn.saved{background:var(--accent-soft);border-color:var(--accent);color:#8a5a10}
+
+  /* ---------- two column info ---------- */
+  .split{display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:center}
+  .split img{border-radius:var(--radius);box-shadow:var(--shadow);width:100%;object-fit:cover;aspect-ratio:4/3}
+  .split h2{margin-bottom:.7rem}
+  .split p{color:var(--ink-soft);font-size:.95rem;margin-bottom:.75rem}
+  .checks{display:grid;gap:.55rem;margin-top:.9rem}
+  .checks li{display:flex;gap:.6rem;font-size:.93rem;color:var(--ink);align-items:flex-start}
+  .checks li::before{
+    content:"✓";flex:none;width:20px;height:20px;border-radius:50%;
+    background:#e8f2fa;color:var(--brand);font-size:.78rem;font-weight:700;
+    display:grid;place-items:center;margin-top:.22rem;
+  }
+
+  /* ---------- CTA ---------- */
+  .cta{
+    background:linear-gradient(120deg,var(--brand-deep),var(--brand));
+    color:#fff;border-radius:18px;padding:2.4rem 2rem;text-align:center;
+    box-shadow:0 18px 40px rgba(18,58,92,.22);
+  }
+  .cta h2{color:#fff}
+  .cta p{color:#dbe9f5;margin:.7rem auto 1.4rem;max-width:44em;font-size:.95rem}
+  .cta .btn-primary{box-shadow:0 8px 22px rgba(0,0,0,.18)}
+
+  /* ---------- footer ---------- */
+  footer.site{
+    background:#0d2a43;color:#b9cddd;padding:2.6rem 0 1.4rem;font-size:.9rem;
+  }
+  footer.site .cols{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:1.8rem}
+  footer.site h3{color:#fff;font-size:.98rem;margin-bottom:.7rem}
+  footer.site a{color:#b9cddd}
+  footer.site a:hover,footer.site a:focus-visible{color:#ffd98a}
+  footer.site li{margin-bottom:.42rem}
+  footer .brandline{display:flex;align-items:center;gap:.5rem;font-size:1.1rem;font-weight:800;color:#fff;margin-bottom:.6rem}
+  footer .brandline .mark{
+    width:30px;height:30px;border-radius:8px;display:grid;place-items:center;font-size:.85rem;
+    background:linear-gradient(135deg,var(--brand-light),var(--accent));color:#0d2a43;
+  }
+  .copyright{
+    border-top:1px solid rgba(255,255,255,.13);margin-top:1.8rem;padding-top:1rem;
+    display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8fa8bb;
+  }
+
+  /* ---------- toast & top ---------- */
+  #toast{
+    position:fixed;left:50%;bottom:5.5rem;transform:translate(-50%,14px);
+    background:var(--brand-deep);color:#fff;padding:.6rem 1.1rem;border-radius:10px;
+    font-size:.88rem;opacity:0;pointer-events:none;transition:all .28s;z-index:200;
+    box-shadow:0 10px 26px rgba(0,0,0,.24);max-width:90vw;text-align:center;
+  }
+  #toast.show{opacity:1;transform:translate(-50%,0)}
+  #topBtn{
+    position:fixed;right:1rem;bottom:1rem;width:44px;height:44px;border-radius:50%;
+    border:0;background:var(--brand);color:#fff;font-size:1.15rem;cursor:pointer;
+    box-shadow:0 8px 20px rgba(18,58,92,.3);opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;z-index:120;
+  }
+  #topBtn.show{opacity:1;pointer-events:auto}
+  #topBtn:hover{background:var(--brand-deep);transform:translateY(-2px)}
+  #topBtn:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+
+  /* ---------- responsive ---------- */
+  @media (max-width:1024px){
+    .hero .wrap{grid-template-columns:1fr;gap:1.6rem}
+    .g3{grid-template-columns:repeat(2,1fr)}
+    .stats{grid-template-columns:repeat(2,1fr)}
+    footer.site .cols{grid-template-columns:1fr 1fr}
+    .split{grid-template-columns:1fr}
+  }
+  @media (max-width:760px){
+    .bar{min-height:58px;gap:.6rem}
+    nav.main{display:none;width:100%;order:3}
+    nav.main.open{display:block}
+    nav.main ul{flex-direction:column;gap:.15rem;padding-bottom:.6rem}
+    nav.main a{padding:.6rem .5rem}
+    .menu-btn{display:block}
+    .g3,.g2{grid-template-columns:1fr}
+    .stats{grid-template-columns:1fr 1fr}
+    .art{grid-template-columns:1fr;gap:.7rem}
+    .art .date{display:flex;gap:.5rem;align-items:baseline;justify-content:center;padding:.4rem}
+    .art .date b{font-size:1.05rem}
+    .search-box{margin-left:0;width:100%}
+    .search-box input{flex:1;min-width:0}
+    section{padding:2.3rem 0}
+    .hero{padding:2.4rem 0 2rem}
+    .cta{padding:1.8rem 1.2rem}
+    footer.site .cols{grid-template-columns:1fr}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="牛视网tv 首页">
+      <span class="mark" aria-hidden="true">牛</span>牛视网tv
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#programs">精选片单</a></li>
+        <li><a href="#insight">影视观察</a></li>
+        <li><a href="#why">平台优势</a></li>
+        <li><a href="#news">动态资讯</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <!-- HERO -->
+  <section class="hero" id="top" aria-labelledby="heroTitle">
+    <div class="wrap">
+      <div>
+        <h1 id="heroTitle">牛视网tv：把<em>高清影视</em>与沉浸观影带回客厅</h1>
+        <p class="lead">牛视网tv 面向家庭观众与影视爱好者，汇集剧集、电影、纪录片与综艺内容，以清晰画质、顺手交互和细腻分类，让每一次打开都有可看之处。</p>
+        <div class="hero-tags" aria-label="平台特色">
+          <span>高清片源</span><span>影视解析</span><span>片单推荐</span><span>家庭共看</span><span>多端同步</span>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#programs">浏览精选片单</a>
+          <a class="btn btn-ghost" href="#insight">阅读影视观察</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-labelledby="heroCardTitle">
+        <h2 id="heroCardTitle">本周热度速览</h2>
+        <ul>
+          <li><span>都市剧 · 长剧集</span><b>热度 96</b></li>
+          <li><span>悬疑电影 · 单片</span><b>热度 92</b></li>
+          <li><span>自然纪录片 · 系列</span><b>热度 88</b></li>
+          <li><span>合家欢综艺 · 周更</span><b>热度 85</b></li>
+          <li><span>经典修复 · 专题</span><b>热度 81</b></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- PROGRAMS -->
+  <section id="programs" aria-labelledby="programsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Curated 精选</span>
+        <h2 id="programsTitle">牛视网tv 精选片单：按心情与场景挑片子</h2>
+        <p>片单围绕题材、节奏与观看场景组织，从独处追剧到一家人的周末夜晚，都能在牛视网tv找到合适的打开方式。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="片单分类筛选">
+        <button type="button" class="on" data-cat="all">全部</button>
+        <button type="button" data-cat="剧集">剧集</button>
+        <button type="button" data-cat="电影">电影</button>
+        <button type="button" data-cat="纪录片">纪录片</button>
+        <button type="button" data-cat="综艺">综艺</button>
+        <label class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索片单关键词" aria-label="搜索片单">
+          <button type="button" id="searchBtn">搜索</button>
+        </label>
+      </div>
+
+      <div class="grid g3" id="cardGrid">
+        <article class="card" data-cat="剧集" data-key="都市 长剧 家庭">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=800&q=60" alt="牛视网tv都市长剧集片单封面，夜晚城市天际线灯光" loading="lazy" width="800" height="450"></div>
+          <div class="body">
+            <span class="tag">剧集</span>
+            <h3>都市长剧：在楼宇灯火里看人间</h3>
+            <p>以通勤、职场与家庭关系为线索的长剧集组合，节奏稳、人物多，适合晚间连续追看。</p>
+            <div class="meta">共 12 部 · 适合独处与通勤</div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="电影" data-key="悬疑 电影 反转">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=60" alt="牛视网tv悬疑电影片单封面，电影院放映厅座椅与银幕光" loading="lazy" width="800" height="450"></div>
+          <div class="body">
+            <span class="tag">电影</span>
+            <h3>悬疑单片：九十分钟的反转练习</h3>
+            <p>短时长、强结构的悬疑电影集合，线索铺陈清晰，适合两三人边看边推演。</p>
+            <div class="meta">共 9 部 · 适合朋友共看</div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="纪录片" data-key="自然 纪录片 山川">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1447752875215-b2761acb3c5d?auto=format&fit=crop&w=800&q=60" alt="牛视网tv自然纪录片片单封面，林间阳光与绿色植被" loading="lazy" width="800" height="450"></div>
+          <div class="body">
+            <span class="tag">纪录片</span>
+            <h3>自然纪录片：山川与四季的慢镜头</h3>
+            <p>从高海拔湖泊到海岸湿地，以长镜头与自然声收录四季变化，适合安静的午后。</p>
+            <div class="meta">共 7 部 · 适合全家观看</div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="综艺" data-key="综艺 合家欢 周更">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=800&q=60" alt="牛视网tv合家欢综艺片单封面，舞台灯光与观众席氛围" loading="lazy" width="800" height="450"></div>
+          <div class="body">
+            <span class="tag">综艺</span>
+            <h3>合家欢综艺：周末晚上的轻松时段</h3>
+            <p>游戏、音乐与短剧结合的周更综艺，时长友好，适合边聊天边看。</p>
+            <div class="meta">共 6 档 · 适合周末夜晚</div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="电影" data-key="经典 修复 电影">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=800&q=60" alt="牛视网tv经典电影修复专题封面，老式影院座位与幕布" loading="lazy" width="800" height="450"></div>
+          <div class="body">
+            <span class="tag">电影</span>
+            <h3>经典修复：旧胶片重新亮起来</h3>
+            <p>经过画面与声音整理的经典作品专题，保留原始影像气质，观看体验更稳定。</p>
+            <div class="meta">共 15 部 · 适合影迷深看</div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="剧集" data-key="青春 剧集 成长">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1499363536502-87642509e31b?auto=format&fit=crop&w=800&q=60" alt="牛视网tv青春成长剧集片单封面，校园走廊与窗外光线" loading="lazy" width="800" height="450"></div>
+          <div class="body">
+            <span class="tag">剧集</span>
+            <h3>青春成长：关于选择与告别的剧集</h3>
+            <p>聚焦校园与初入社会阶段的成长剧，台词自然，情绪克制，适合慢慢看。</p>
+            <div class="meta">共 10 部 · 适合夜晚独看</div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的片单，换个关键词或切换分类试试。</p>
+    </div>
+  </section>
+
+  <!-- INSIGHT -->
+  <section id="insight" aria-labelledby="insightTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Insight 影视观察</span>
+        <h2 id="insightTitle">用更慢的方式理解一部作品</h2>
+        <p>牛视网tv 的影视观察不只提供简介，而是把镜头语言、叙事节奏与观看体验放在一起谈，帮助观众形成自己的判断。</p>
+      </div>
+      <div class="split">
+        <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=900&q=60" alt="影视观察栏目配图，观众在放映厅中专注观看银幕" loading="lazy" width="900" height="675">
+        <div>
+          <h2>从镜头到节奏：好内容经得起回看</h2>
+          <p>一部作品是否耐看，往往取决于细节：光线如何落在人物脸上，剪辑留给情绪多少空间，配乐在哪个节点收住。牛视网tv 在片单之外持续整理这些观看线索。</p>
+          <p>我们把讨论拆成可读的段落：先看故事结构，再看影像表达，最后回到观众的真实感受。这样的顺序让影评更像一次耐心的同行，而不是简单的评分。</p>
+          <ul class="checks">
+            <li>镜头语言拆解：构图、色彩与场面调度</li>
+            <li>叙事节奏分析：长剧集与单片的差异</li>
+            <li>声音设计：配乐、环境声与留白</li>
+            <li>观看场景建议：独看、共看与投屏</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY -->
+  <section id="why" aria-labelledby="whyTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Why 平台优势</span>
+        <h2 id="whyTitle">牛视网tv 为什么值得放进收藏夹</h2>
+        <p>从画质、分类到交互，平台围绕“看得清、找得到、看得下去”做减法，让观看这件事更专注。</p>
+      </div>
+      <div class="grid g3">
+        <div class="card">
+          <div class="body">
+            <h3>清晰稳定的画质</h3>
+            <p>针对不同网络环境自适应调整码率，减少卡顿与模糊，画面层次保留更完整，暗部细节更耐看。</p>
+            <span class="tag">播放体验</span>
+          </div>
+        </div>
+        <div class="card">
+          <div class="body">
+            <h3>有逻辑的分类导航</h3>
+            <p>按题材、时长与观看场景多维度组织片单，减少翻找时间，让选择变得直接。</p>
+            <span class="tag">内容组织</span>
+          </div>
+        </div>
+        <div class="card">
+          <div class="body">
+            <h3>轻量但完整的交互</h3>
+            <p>收藏、点赞与分享都有明确状态反馈，操作有回应，观看过程不被打断。</p>
+            <span class="tag">交互细节</span>
+          </div>
+        </div>
+        <div class="card">
+          <div class="body">
+            <h3>多端观看衔接</h3>
+            <p>手机、平板与电视端的进度记录统一管理，通勤时看一半，回家投屏接着看。</p>
+            <span class="tag">跨端同步</span>
+          </div>
+        </div>
+        <div class="card">
+          <div class="body">
+            <h3>持续更新的片单</h3>
+            <p>结合季节、节日与话题更新专题合辑，让片单保持新鲜，而不是一次性的列表。</p>
+            <span class="tag">更新节奏</span>
+          </div>
+        </div>
+        <div class="card">
+          <div class="body">
+            <h3>面向家庭的观看建议</h3>
+            <p>标注适合共看的类型与内容提示，帮助家庭成员快速达成共识，减少选择分歧。</p>
+            <span class="tag">家庭场景</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="stats" style="margin-top:2rem">
+        <div class="stat"><b>3200+</b><span>影视条目整理</span></div>
+        <div class="stat"><b>86</b><span>主题片单合辑</span></div>
+        <div class="stat"><b>4.7</b><span>观众综合评分</span></div>
+        <div class="stat"><b>7×12</b><span>内容更新节奏</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">News 动态资讯</span>
+        <h2 id="newsTitle">牛视网tv 近期内容动态</h2>
+        <p>片单上新、专题策划与观看体验优化，都记录在这里。下面的内容可点赞、收藏或复制分享链接。</p>
+      </div>
+      <div class="art-list">
+        <article class="art">
+          <div class="date"><b>02</b><span>12月</span></div>
+          <div>
+            <h3>冬季片单更新：把暖色调留给夜晚</h3>
+            <p>本期片单以室内场景与慢节奏作品为主，收录都市剧集、手作纪录片与合家欢综艺共 18 部，适合在天气转凉后逐一看完。</p>
+            <div class="row-actions">
+              <button class="mini-btn likeBtn" type="button" data-count="42"><span aria-hidden="true">👍</span> 有用 <b>42</b></button>
+              <button class="mini-btn saveBtn" type="button"><span aria-hidden="true">☆</span> 收藏</button>
+              <button class="mini-btn copyBtn" type="button" data-url="https://www.niushitv.example.com/#news">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="art">
+          <div class="date"><b>27</b><span>11月</span></div>
+          <div>
+            <h3>经典修复专题上线，画面层次重新校正</h3>
+            <p>专题对 15 部经典影片的画面与声音进行整理，保留原有影像质感的同时提升暗部表现，适合在大屏上重温。</p>
+            <div class="row-actions">
+              <button class="mini-btn likeBtn" type="button" data-count="67"><span aria-hidden="true">👍</span> 有用 <b>67</b></button>
+              <button class="mini-btn saveBtn" type="button"><span aria-hidden="true">☆</span> 收藏</button>
+              <button class="mini-btn copyBtn" type="button" data-url="https://www.niushitv.example.com/#news">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="art">
+          <div class="date"><b>20</b><span>11月</span></div>
+          <div>
+            <h3>播放器码率策略优化，弱网环境更平滑</h3>
+            <p>新版播放策略在检测到网络波动时会更早切换清晰度，减少中途等待，暂停与续播的位置记录也更为准确。</p>
+            <div class="row-actions">
+              <button class="mini-btn likeBtn" type="button" data-count="35"><span aria-hidden="true">👍</span> 有用 <b>35</b></button>
+              <button class="mini-btn saveBtn" type="button"><span aria-hidden="true">☆</span> 收藏</button>
+              <button class="mini-btn copyBtn" type="button" data-url="https://www.niushitv.example.com/#news">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="art">
+          <div class="date"><b>11</b><span>11月</span></div>
+          <div>
+            <h3>自然纪录片合集扩容，新增海岸湿地章节</h3>
+            <p>新增章节以潮间带生态为拍摄对象，配合自然声收录，适合在午后安静观看，也是家庭共看的友好选择。</p>
+            <div class="row-actions">
+              <button class="mini-btn likeBtn" type="button" data-count="51"><span aria-hidden="true">👍</span> 有用 <b>51</b></button>
+              <button class="mini-btn saveBtn" type="button"><span aria-hidden="true">☆</span> 收藏</button>
+              <button class="mini-btn copyBtn" type="button" data-url="https://www.niushitv.example.com/#news">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ 常见问答</span>
+        <h2 id="faqTitle">关于牛视网tv 的常见问题</h2>
+        <p>把观众最常问的问题集中在这里，点击标题即可展开查看。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">牛视网tv 的内容分类是怎么组织的？<span class="ico" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>平台按题材、时长与观看场景三个维度组织内容，片单在首页与专题页同步更新，方便快速定位到符合当前心情的作品。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">观看时画质会自动变化吗？<span class="ico" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>会。播放器根据当前网络状况自动选择合适码率，网络恢复后逐步提升清晰度，尽量保持观看过程连贯。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">收藏与点赞会保留吗？<span class="ico" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>在浏览器本地会保存当前状态，重新打开页面后仍能看到之前的点赞与收藏标记，便于回看。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">适合一家人一起看吗？<span class="ico" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>平台在片单中标注了共看友好程度，自然纪录片、合家欢综艺与经典修复专题都是家庭场景的常见选择。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">可以在电视上投屏观看吗？<span class="ico" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>支持常见的投屏方式，手机端与电视端进度可衔接，适合从通勤路上延续到客厅大屏。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta">
+        <h2 id="ctaTitle">把牛视网tv 放进你的日常观看清单</h2>
+        <p>从一部片子开始，慢慢建立自己的片单。清晰的分类、稳定的播放与有回应的交互，让观看变成一件安静而完整的事。</p>
+        <a class="btn btn-primary" href="#programs">回到精选片单</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <div class="brandline"><span class="mark" aria-hidden="true">牛</span>牛视网tv</div>
+        <p>专注高清影视内容整理与观影体验优化，为观众提供清晰的片单、耐心的解析与顺手的使用体验。</p>
+      </div>
+      <div>
+        <h3>内容导航</h3>
+        <ul>
+          <li><a href="#programs">精选片单</a></li>
+          <li><a href="#insight">影视观察</a></li>
+          <li><a href="#why">平台优势</a></li>
+          <li><a href="#news">动态资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>观影指南</h3>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#programs">分类筛选</a></li>
+          <li><a href="#insight">镜头解析</a></li>
+          <li><a href="#news">更新记录</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关注我们</h3>
+        <ul>
+          <li><a href="#news">片单周报</a></li>
+          <li><a href="#insight">影评专栏</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 牛视网tv · 高清影视观看与片单推荐</span>
+      <span>内容为演示整理，仅供阅读参考</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="topBtn" type="button" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"牛视网tv",
+  "url":"https://www.niushitv.example.com/",
+  "description":"牛视网tv是专注高清影视与在线视频内容的综合平台，提供影视资讯、片单解析、观影指南与会员服务。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"牛视网tv",
+    "logo":"https://www.niushitv.example.com/logo.png"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.niushitv.example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    if(!toast) return;
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* mobile nav */
+  var menuBtn = document.getElementById('menuBtn');
+  var mainNav = document.getElementById('mainNav');
+  if(menuBtn && mainNav){
+    menuBtn.addEventListener('click', function(){
+      var open = mainNav.classList.toggle('open');
+      menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      menuBtn.textContent = open ? '✕ 关闭' : '☰ 菜单';
+    });
+    mainNav.addEventListener('click', function(e){
+      if(e.target.tagName === 'A' && window.innerWidth <= 760){
+        mainNav.classList.remove('open');
+        menuBtn.setAttribute('aria-expanded','false');
+        menuBtn.textContent = '☰ 菜单';
+      }
+    });
+  }
+
+  /* filter + search */
+  var filterBtns = document.querySelectorAll('.filter-bar button[data-cat]');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var currentCat = 'all';
+  var currentKey = '';
+
+  function applyFilter(){
+    var shown = 0;
+    cards.forEach(function(card){
+      var catOk = currentCat === 'all' || card.getAttribute('data-cat') === currentCat;
+      var text = (card.textContent + ' ' + (card.getAttribute('data-key')||'')).toLowerCase();
+      var keyOk = !currentKey || text.indexOf(currentKey) !== -1;
+      var ok = catOk && keyOk;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    if(emptyTip) emptyTip.classList.toggle('show', shown === 0);
+  }
+
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.classList.remove('on'); });
+      btn.classList.add('on');
+      currentCat = btn.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+
+  function doSearch(){
+    currentKey = (searchInput && searchInput.value || '').trim().toLowerCase();
+    applyFilter();
+    if(currentKey && emptyTip && emptyTip.classList.contains('show')){
+      showToast('没有匹配的片单，试试其他关键词');
+    }
+  }
+  if(searchBtn) searchBtn.addEventListener('click', doSearch);
+  if(searchInput){
+    searchInput.addEventListener('keydown', function(e){
+      if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+    });
+    searchInput.addEventListener('input', function(){
+      if(searchInput.value.trim() === ''){ currentKey = ''; applyFilter(); }
+    });
+  }
+
+  /* likes */
+  document.querySelectorAll('.likeBtn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var b = btn.querySelector('b');
+      var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      var n = liked ? base + 1 : base;
+      if(b) b.textContent = n;
+      showToast(liked ? '已标记为有用' : '已取消标记');
+    });
+  });
+
+  /* save */
+  document.querySelectorAll('.saveBtn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.innerHTML = saved ? '<span aria-hidden="true">★</span> 已收藏' : '<span aria-hidden="true">☆</span> 收藏';
+      showToast(saved ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  /* copy link */
+  document.querySelectorAll('.copyBtn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = btn.getAttribute('data-url') || window.location.href;
+      function fallback(){
+        try{
+          var ta = document.createElement('textarea');
+          ta.value = url; ta.style.position='fixed'; ta.style.opacity='0';
+          document.body.appendChild(ta); ta.select();
+          document.execCommand('copy');
+          document.body.removeChild(ta);
+          showToast('链接已复制');
+        }catch(err){
+          showToast('复制失败，可手动选择链接');
+        }
+      }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('链接已复制');
+        }).catch(fallback);
+      }else{
+        fallback();
+      }
+    });
+  });
+
+  /* faq */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    if(!q || !a) return;
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      a.style.maxHeight = open ? (a.scrollHeight + 20) + 'px' : '0px';
+    });
+  });
+
+  /* back to top */
+  var topBtn = document.getElementById('topBtn');
+  window.addEventListener('scroll', function(){
+    if(topBtn) topBtn.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  if(topBtn){
+    topBtn.addEventListener('click', function(){
+      window.scrollTo({top:0, behavior:'smooth'});
+    });
+  }
+
+  /* nav active on scroll */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('nav.main a[href^="#"]'));
+  var sections = navLinks.map(function(a){
+    return document.querySelector(a.getAttribute('href'));
+  });
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 120;
+    var idx = 0;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= pos) idx = i;
+    });
+    navLinks.forEach(function(a, i){ a.classList.toggle('active', i === idx); });
+  }, {passive:true});
+})();
+</script>
+</body>
+  </html>
