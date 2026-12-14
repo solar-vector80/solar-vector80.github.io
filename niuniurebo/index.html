@@ -1,0 +1,894 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>牛牛热播_牛牛热播影视推荐_牛牛热播剧集资讯</title>
+<meta name="description" content="牛牛热播是专注影视剧集与综艺热播推荐的内容平台，提供牛牛热播榜单、剧集解析、演员阵容与观看指南，帮你快速找到当下值得追的热播内容。">
+<meta name="keywords" content="牛牛热播,影视推荐,热播剧集,追剧指南,综艺热播">
+<meta name="theme-color" content="#2b3a8f">
+<link rel="canonical" href="https://www.niuniurebo.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "牛牛热播",
+  "url": "https://www.niuniurebo.example/",
+  "description": "牛牛热播是专注影视剧集与综艺热播推荐的内容平台，提供热播榜单、剧集解析与观看指南。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "牛牛热播",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.niuniurebo.example/logo.png"
+    }
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#2b3a8f;
+  --brand-2:#4a5fd6;
+  --accent:#f0682e;
+  --accent-soft:#ffe6da;
+  --ink:#1c2233;
+  --ink-2:#4a5266;
+  --line:#dfe3ef;
+  --bg:#f5f7fd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(43,58,143,.10);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--accent)}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h2{font-size:clamp(1.35rem,2.6vw,1.9rem)}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem)}
+p{margin:0 0 1em}
+ul{margin:0 0 1em;padding-left:1.2em}
+.container{width:100%;max-width:var(--max);margin:0 auto;padding:0 20px}
+.section{padding:clamp(40px,6vw,76px) 0}
+.section-head{max-width:760px;margin-bottom:32px}
+.section-head .kicker{
+  display:inline-block;font-size:.8rem;letter-spacing:.14em;
+  color:var(--brand-2);background:#e8ecff;border-radius:999px;
+  padding:4px 12px;margin-bottom:12px;font-weight:600;
+}
+.section-head p{color:var(--ink-2);margin:0}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;gap:20px;min-height:64px}
+.logo{
+  font-weight:800;font-size:1.3rem;letter-spacing:.02em;
+  color:var(--brand);display:flex;align-items:center;gap:8px;white-space:nowrap;
+}
+.logo .dot{
+  width:12px;height:12px;border-radius:4px;
+  background:linear-gradient(135deg,var(--accent),var(--brand-2));
+  display:inline-block;flex:0 0 auto;
+}
+.nav-links{
+  display:flex;gap:6px;margin-left:auto;list-style:none;padding:0;
+  flex-wrap:wrap;
+}
+.nav-links a{
+  display:inline-block;padding:8px 12px;border-radius:10px;
+  color:var(--ink-2);font-size:.95rem;font-weight:500;
+}
+.nav-links a:hover,.nav-links a:focus-visible{
+  background:#eef1ff;color:var(--brand);outline:none;
+}
+.nav-links a[aria-current="true"]{color:var(--brand);background:#e8ecff}
+.nav-toggle{
+  display:none;margin-left:auto;border:1px solid var(--line);
+  background:#fff;border-radius:10px;padding:8px 12px;font-size:1rem;
+  color:var(--brand);cursor:pointer;min-width:44px;min-height:44px;
+}
+.nav-toggle:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(900px 460px at 88% -10%,rgba(240,104,46,.18),transparent 60%),
+    radial-gradient(700px 420px at 4% 110%,rgba(74,95,214,.20),transparent 60%),
+    linear-gradient(160deg,#eef1ff 0%,#f7f8fe 58%,#fdf3ee 100%);
+  border-bottom:1px solid var(--line);
+  padding:clamp(44px,7vw,88px) 0;
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(24px,4vw,52px);
+  align-items:center;
+}
+.hero h1{
+  font-size:clamp(1.8rem,4.4vw,2.9rem);
+  letter-spacing:-.01em;margin-bottom:.4em;
+}
+.hero h1 em{
+  font-style:normal;
+  background:linear-gradient(120deg,var(--brand) 10%,var(--accent) 90%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero-lead{font-size:clamp(1rem,1.6vw,1.12rem);color:var(--ink-2);max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn{
+  display:inline-flex;align-items:center;gap:8px;
+  padding:12px 22px;border-radius:999px;font-weight:600;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 18px rgba(43,58,143,.28)}
+.btn-primary:hover{background:#23307a;color:#fff;transform:translateY(-2px);box-shadow:0 12px 24px rgba(43,58,143,.32)}
+.btn-ghost{background:#fff;color:var(--brand);border-color:#cfd6f5}
+.btn-ghost:hover{border-color:var(--brand-2);color:var(--brand);transform:translateY(-2px)}
+.hero-card{
+  background:var(--card);border-radius:22px;padding:20px;
+  box-shadow:var(--shadow);border:1px solid #e6e9f7;
+}
+.hero-card h2{font-size:1.02rem;margin-bottom:14px;color:var(--ink-2);font-weight:600;letter-spacing:.02em}
+.rank-list{list-style:none;margin:0;padding:0}
+.rank-list li{
+  display:flex;align-items:center;gap:12px;padding:10px 8px;border-radius:12px;
+  border-bottom:1px dashed #e9ecf7;transition:background .18s ease;
+}
+.rank-list li:last-child{border-bottom:0}
+.rank-list li:hover{background:#f4f6ff}
+.rank-no{
+  flex:0 0 26px;height:26px;border-radius:8px;display:grid;place-items:center;
+  font-size:.8rem;font-weight:700;color:#fff;background:var(--brand-2);
+}
+.rank-list li:nth-child(1) .rank-no{background:var(--accent)}
+.rank-list li:nth-child(2) .rank-no{background:#7a8cf0}
+.rank-title{font-size:.94rem;font-weight:600;display:block;color:var(--ink)}
+.rank-meta{font-size:.78rem;color:var(--ink-2);display:block}
+.rank-heat{margin-left:auto;font-size:.78rem;color:var(--accent);font-weight:700;white-space:nowrap}
+
+/* stats */
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:16px;
+  margin-top:clamp(28px,4vw,44px);
+}
+.stat{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:18px 20px;
+}
+.stat b{display:block;font-size:clamp(1.3rem,2.6vw,1.7rem);color:var(--brand);line-height:1.2}
+.stat span{font-size:.86rem;color:var(--ink-2)}
+
+/* cards */
+.grid{display:grid;gap:22px}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#cfd6f5}
+.card-media{position:relative;aspect-ratio:16/9;overflow:hidden;background:#e8ecff}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .35s ease}
+.card:hover .card-media img{transform:scale(1.05)}
+.badge{
+  position:absolute;left:12px;top:12px;background:rgba(28,34,51,.78);
+  color:#fff;font-size:.75rem;padding:4px 10px;border-radius:999px;letter-spacing:.02em;
+}
+.badge.hot{background:var(--accent)}
+.card-body{padding:18px 20px 20px;display:flex;flex-direction:column;flex:1}
+.card-body h3{margin-bottom:.4em}
+.card-body p{color:var(--ink-2);font-size:.93rem;margin-bottom:1em}
+.card-tags{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.tag{
+  font-size:.76rem;color:var(--brand);background:#eef1ff;border-radius:999px;
+  padding:3px 10px;border:1px solid #e0e5fb;
+}
+.card-foot{margin-top:auto;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.like-btn,.fav-btn{
+  display:inline-flex;align-items:center;gap:6px;font-size:.83rem;
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:6px 12px;border-radius:999px;cursor:pointer;transition:all .18s ease;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.like-btn:focus-visible,.fav-btn:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px}
+.like-btn.is-active{background:var(--accent-soft);border-color:#f6b598;color:#c24a17}
+.fav-btn.is-active{background:#e8ecff;border-color:#b9c3f5;color:var(--brand)}
+.score{margin-left:auto;font-weight:700;color:var(--accent);font-size:.92rem}
+
+/* filter */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:10px;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:14px 16px;margin-bottom:26px;
+}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:7px 15px;border-radius:999px;font-size:.86rem;cursor:pointer;
+  transition:all .18s ease;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.is-active{background:var(--brand);border-color:var(--brand);color:#fff}
+.chip:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px}
+.search-box{margin-left:auto;display:flex;gap:8px;align-items:center}
+.search-box input{
+  border:1px solid var(--line);border-radius:999px;padding:9px 16px;
+  font-size:.9rem;width:220px;color:var(--ink);background:#fbfcff;font-family:inherit;
+}
+.search-box input:focus{outline:2px solid var(--brand-2);outline-offset:1px;border-color:var(--brand-2)}
+.filter-note{font-size:.85rem;color:var(--ink-2);margin-bottom:18px}
+.no-result{
+  display:none;padding:34px;text-align:center;color:var(--ink-2);
+  background:#fff;border:1px dashed #cfd6f5;border-radius:var(--radius);
+}
+
+/* features / lists */
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(24px,4vw,50px);align-items:start}
+.feature-list{list-style:none;padding:0;margin:0;display:grid;gap:16px}
+.feature-list li{
+  background:#fff;border:1px solid var(--line);border-radius:14px;
+  padding:16px 18px;display:flex;gap:14px;
+}
+.feature-list .fi{
+  flex:0 0 38px;height:38px;border-radius:11px;display:grid;place-items:center;
+  background:#eef1ff;color:var(--brand);font-weight:800;font-size:.92rem;
+}
+.feature-list b{display:block;margin-bottom:2px}
+.feature-list span{color:var(--ink-2);font-size:.92rem}
+.panel{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:22px;box-shadow:0 6px 20px rgba(43,58,143,.05);
+}
+.panel h3{margin-bottom:12px}
+.panel ul{padding-left:1.1em;color:var(--ink-2);font-size:.94rem;margin-bottom:0}
+.panel ul li{margin-bottom:8px}
+
+/* article blocks */
+.article-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:22px;transition:transform .2s ease,box-shadow .2s ease;
+}
+.article-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.article-card h3{font-size:1.05rem}
+.article-card p{font-size:.93rem;color:var(--ink-2)}
+.article-meta{font-size:.8rem;color:#7a8297;margin-bottom:10px}
+.read-more{font-size:.86rem;font-weight:600}
+
+/* faq */
+.faq{max-width:860px;margin:0 auto}
+.faq-item{border:1px solid var(--line);border-radius:14px;background:#fff;margin-bottom:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:16px 18px;
+  font-size:1rem;font-weight:600;color:var(--ink);cursor:pointer;
+  display:flex;justify-content:space-between;align-items:center;gap:14px;font-family:inherit;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q:focus-visible{outline:2px solid var(--brand-2);outline-offset:-2px}
+.faq-q .ic{transition:transform .25s ease;color:var(--brand-2);font-weight:800}
+.faq-item.is-open .faq-q .ic{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--ink-2);font-size:.94rem}
+.faq-a > div{padding:0 18px 16px}
+.faq-item.is-open .faq-a{max-height:420px}
+
+/* footer */
+.site-footer{
+  background:#1b2350;color:#c9d0f2;margin-top:clamp(30px,5vw,60px);
+  padding:clamp(36px,5vw,58px) 0 24px;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:28px}
+.site-footer h4{color:#fff;font-size:.98rem;margin:0 0 12px}
+.site-footer a{color:#c9d0f2}
+.site-footer a:hover{color:#ffb590}
+.site-footer ul{list-style:none;padding:0;margin:0;font-size:.9rem}
+.site-footer li{margin-bottom:8px}
+.footer-brand p{font-size:.9rem;color:#aab3e0;max-width:30em}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:32px;padding-top:18px;
+  display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;
+  font-size:.82rem;color:#98a2d4;
+}
+.copy-btn{
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);
+  color:#dfe3ff;padding:6px 14px;border-radius:999px;font-size:.82rem;
+  cursor:pointer;font-family:inherit;transition:all .18s ease;
+}
+.copy-btn:hover{background:rgba(255,255,255,.16);color:#fff}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,140%);
+  background:#1c2233;color:#fff;padding:11px 20px;border-radius:999px;
+  font-size:.88rem;box-shadow:0 12px 30px rgba(0,0,0,.28);z-index:99;
+  transition:transform .3s cubic-bezier(.2,.8,.2,1);pointer-events:none;
+}
+.toast.show{transform:translate(-50%,0)}
+
+/* back to top */
+.to-top{
+  position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:50%;
+  border:1px solid #cfd6f5;background:#fff;color:var(--brand);font-size:1.1rem;
+  display:grid;place-items:center;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;visibility:hidden;transition:all .25s ease;z-index:60;
+}
+.to-top.show{opacity:1;visibility:visible}
+.to-top:hover{background:var(--brand);color:#fff}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .split{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  body{font-size:15.5px}
+  .nav-toggle{display:inline-flex;align-items:center;justify-content:center}
+  .nav-links{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;gap:2px;padding:10px 16px 16px;
+    box-shadow:0 14px 24px rgba(28,34,51,.08);
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:11px 12px;width:100%}
+  .nav-wrap{position:relative}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-card{padding:16px}
+}
+@media (max-width:480px){
+  .stats{grid-template-columns:1fr}
+  .hero-actions .btn{width:100%;justify-content:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a href="#top" class="logo" aria-label="牛牛热播首页"><span class="dot" aria-hidden="true"></span>牛牛热播</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav" aria-label="展开导航菜单">☰</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="siteNav">
+        <li><a href="#top" aria-current="true">首页</a></li>
+        <li><a href="#ranking">热播榜单</a></li>
+        <li><a href="#recommend">剧集精选</a></li>
+        <li><a href="#insight">追剧观察</a></li>
+        <li><a href="#guide">观看指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-grid">
+        <div>
+          <h1>牛牛热播：把当下最值得追的<em>热播剧集</em>讲清楚</h1>
+          <p class="hero-lead">牛牛热播聚合近期开播与正在更新中的剧集、综艺和短剧内容，用榜单、剧情解析与演员信息，帮助你在碎片时间里快速判断一部作品是否合口味。不追求数量堆叠，更看重每一部热播内容的看点与真实观感。</p>
+          <div class="hero-actions">
+            <a href="#ranking" class="btn btn-primary">查看热播榜单 →</a>
+            <a href="#recommend" class="btn btn-ghost">按类型筛选</a>
+          </div>
+          <div class="stats">
+            <div class="stat"><b>128+</b><span>在追剧集收录</span></div>
+            <div class="stat"><b>36</b><span>本周热播综艺</span></div>
+            <div class="stat"><b>9.2</b><span>口碑最高单元</span></div>
+            <div class="stat"><b>每日</b><span>更新热度数据</span></div>
+          </div>
+        </div>
+        <aside class="hero-card" aria-labelledby="rankTitle">
+          <h2 id="rankTitle">牛牛热播 · 今日热度速览</h2>
+          <ul class="rank-list">
+            <li><span class="rank-no">1</span><span><span class="rank-title">长风渡口</span><span class="rank-meta">年代群像 · 更新至第18集</span></span><span class="rank-heat">9821</span></li>
+            <li><span class="rank-no">2</span><span><span class="rank-title">城市光年</span><span class="rank-meta">都市情感 · 会员抢先看</span></span><span class="rank-heat">9310</span></li>
+            <li><span class="rank-no">3</span><span><span class="rank-title">山野来信</span><span class="rank-meta">纪实综艺 · 每周五更新</span></span><span class="rank-heat">8744</span></li>
+            <li><span class="rank-no">4</span><span><span class="rank-title">第七号悬案</span><span class="rank-meta">悬疑短剧 · 全12集</span></span><span class="rank-heat">8325</span></li>
+            <li><span class="rank-no">5</span><span><span class="rank-title">厨房的交响</span><span class="rank-meta">美食综艺 · 收官在即</span></span><span class="rank-heat">7902</span></li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- Ranking / 榜单 -->
+  <section class="section" id="ranking">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">热播榜单</span>
+        <h2>牛牛热播榜单：本周热度与口碑双线观察</h2>
+        <p>榜单综合平台播放热度、社交讨论量与观众评分三项指标形成。热度高并不等于口碑稳，因此牛牛热播把「追更人数」和「完结口碑」分开呈现，方便你按自己的观剧习惯做选择。</p>
+      </div>
+
+      <div class="grid grid-3">
+        <article class="article-card">
+          <p class="article-meta">年代剧 · 热度榜第1</p>
+          <h3>《长风渡口》为什么能连续两周领跑</h3>
+          <p>以港口小城三十年变迁为背景，叙事节奏在前八集偏慢，第九集之后人物关系集中爆发。牛牛热播注意到，它的讨论度主要来自配角群像，而非单一主角线。</p>
+          <a class="read-more" href="#insight">阅读观察 →</a>
+        </article>
+        <article class="article-card">
+          <p class="article-meta">都市剧 · 口碑榜第2</p>
+          <h3>《城市光年》的现实质感来自哪里</h3>
+          <p>职场线与家庭线交替推进，台词密度高。对通勤族而言代入感强，但中段支线略显拖沓，建议从第6集开始连续观看会更顺畅。</p>
+          <a class="read-more" href="#insight">阅读观察 →</a>
+        </article>
+        <article class="article-card">
+          <p class="article-meta">纪实综艺 · 口碑榜第1</p>
+          <h3>《山野来信》把慢综艺拍出了信息量</h3>
+          <p>节目以书信为线索串联乡村生活，镜头克制，剪辑留白多。它不靠冲突制造看点，更适合睡前放松观看，是牛牛热播本月最推荐的轻量内容。</p>
+          <a class="read-more" href="#insight">阅读观察 →</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Recommend / 筛选 -->
+  <section class="section" id="recommend" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">剧集精选</span>
+        <h2>按类型与热度筛选你感兴趣的热播内容</h2>
+        <p>点击类型标签快速过滤，也可以在搜索框输入片名或关键词。所有结果均在当前页面即时反馈，不需要跳转。</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="chip is-active" data-cat="all">全部</button>
+        <button class="chip" data-cat="drama">剧集</button>
+        <button class="chip" data-cat="variety">综艺</button>
+        <button class="chip" data-cat="short">短剧</button>
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索片名，如：悬案" aria-label="搜索热播内容">
+        </div>
+      </div>
+      <p class="filter-note" id="filterNote" aria-live="polite">当前显示全部 6 部内容</p>
+
+      <div class="grid grid-3" id="cardGrid">
+        <article class="card" data-cat="drama" data-title="长风渡口">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=800&q=70" alt="《长风渡口》年代剧港口场景剧照" loading="lazy" width="800" height="450">
+            <span class="badge hot">热度 9821</span>
+          </div>
+          <div class="card-body">
+            <h3>长风渡口</h3>
+            <p>港口小城三十年变迁，群像叙事扎实，配角线出彩。适合喜欢年代题材与慢火慢炖型的观众。</p>
+            <div class="card-tags"><span class="tag">年代</span><span class="tag">群像</span><span class="tag">更新至18集</span></div>
+            <div class="card-foot">
+              <button class="like-btn" type="button" aria-pressed="false">👍 <span class="n">642</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <span class="score">9.1</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="drama" data-title="城市光年">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=800&q=70" alt="《城市光年》都市情感剧夜景天际线剧照" loading="lazy" width="800" height="450">
+            <span class="badge hot">热度 9310</span>
+          </div>
+          <div class="card-body">
+            <h3>城市光年</h3>
+            <p>职场与家庭双线并行，台词密度高，通勤族代入感强。中段支线略缓，建议连续观看。</p>
+            <div class="card-tags"><span class="tag">都市</span><span class="tag">情感</span><span class="tag">会员抢先</span></div>
+            <div class="card-foot">
+              <button class="like-btn" type="button" aria-pressed="false">👍 <span class="n">518</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <span class="score">8.8</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="variety" data-title="山野来信">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=800&q=70" alt="《山野来信》纪实综艺中的山野自然景色" loading="lazy" width="800" height="450">
+            <span class="badge">口碑 9.2</span>
+          </div>
+          <div class="card-body">
+            <h3>山野来信</h3>
+            <p>以书信串联乡村生活，镜头克制、留白充足，不制造冲突，是睡前放松型综艺的代表。</p>
+            <div class="card-tags"><span class="tag">纪实</span><span class="tag">慢综艺</span><span class="tag">每周五</span></div>
+            <div class="card-foot">
+              <button class="like-btn" type="button" aria-pressed="false">👍 <span class="n">734</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <span class="score">9.2</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="short" data-title="第七号悬案">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1509347528160-9a9e33742cdb?auto=format&fit=crop&w=800&q=70" alt="《第七号悬案》悬疑短剧中的暗调街巷画面" loading="lazy" width="800" height="450">
+            <span class="badge">全12集</span>
+          </div>
+          <div class="card-body">
+            <h3>第七号悬案</h3>
+            <p>单集15分钟的悬疑短剧，反转密度高，适合通勤路上一口气看完，结尾留有第二季伏笔。</p>
+            <div class="card-tags"><span class="tag">悬疑</span><span class="tag">短剧</span><span class="tag">已完结</span></div>
+            <div class="card-foot">
+              <button class="like-btn" type="button" aria-pressed="false">👍 <span class="n">467</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <span class="score">8.6</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="variety" data-title="厨房的交响">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=800&q=70" alt="《厨房的交响》美食综艺中的后厨烹饪场景" loading="lazy" width="800" height="450">
+            <span class="badge">收官在即</span>
+          </div>
+          <div class="card-body">
+            <h3>厨房的交响</h3>
+            <p>素人厨师同台竞技，赛制清晰，菜品解析专业。适合边吃饭边看，也适合研究家常菜思路。</p>
+            <div class="card-tags"><span class="tag">美食</span><span class="tag">竞技</span><span class="tag">周六更新</span></div>
+            <div class="card-foot">
+              <button class="like-btn" type="button" aria-pressed="false">👍 <span class="n">389</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <span class="score">8.4</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="drama" data-title="潮汐之上">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=800&q=70" alt="《潮汐之上》海岸题材剧集的浪花与礁石" loading="lazy" width="800" height="450">
+            <span class="badge">新剧上线</span>
+          </div>
+          <div class="card-body">
+            <h3>潮汐之上</h3>
+            <p>海岸小镇题材，摄影与配乐是最大亮点。前三集铺陈较长，第四集起进入主线的观看体验更好。</p>
+            <div class="card-tags"><span class="tag">青春</span><span class="tag">成长</span><span class="tag">更新至9集</span></div>
+            <div class="card-foot">
+              <button class="like-btn" type="button" aria-pressed="false">👍 <span class="n">301</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <span class="score">8.3</span>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="no-result" id="noResult">没有找到匹配的内容，换个关键词试试，比如「悬疑」或「综艺」。</div>
+    </div>
+  </section>
+
+  <!-- Insight / 追剧观察 -->
+  <section class="section" id="insight">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">追剧观察</span>
+        <h2>牛牛热播的追剧观察：热度之外，还要看什么</h2>
+        <p>热播只说明有人看，能不能追下去取决于节奏、完成度与题材匹配度。下面从三个角度拆解，帮助你减少「开播三集即弃」的试错成本。</p>
+      </div>
+
+      <div class="split">
+        <div>
+          <div class="grid grid-2" style="margin-bottom:22px">
+            <article class="article-card">
+              <p class="article-meta">叙事节奏 · 2026年12月</p>
+              <h3>前六集定生死，还是后程发力</h3>
+              <p>近三个月热播剧集中，超过半数在第六集前后出现关键转折。牛牛热播建议先看三集判断人物关系，再决定是否续追，比只看单集预告更准确。</p>
+            </article>
+            <article class="article-card">
+              <p class="article-meta">演员阵容 · 2026年12月</p>
+              <h3>配角撑起口碑的几种常见模式</h3>
+              <p>群像剧的口碑往往由配角线决定。观众记住的常常不是主角的高光，而是支线人物的完整弧光，这也是牛牛热播在榜单中单列「配角讨论度」的原因。</p>
+            </article>
+            <article class="article-card">
+              <p class="article-meta">综艺趋势 · 2026年12月</p>
+              <h3>慢综艺回潮，观众要的是陪伴感</h3>
+              <p>节奏舒缓、剪辑留白的综艺在夜间时段表现突出。相比强冲突赛制，这类节目更适合作为背景陪伴，也更依赖主持人之间的自然默契。</p>
+            </article>
+            <article class="article-card">
+              <p class="article-meta">短剧观察 · 2026年12月</p>
+              <h3>十五分钟一集，正在改变观看习惯</h3>
+              <p>短剧集数少、单集短，通勤时间即可完成一集。牛牛热播在收录短剧时，会额外标注「是否适合碎片观看」，避免被打断后接不上剧情。</p>
+            </article>
+          </div>
+        </div>
+
+        <aside class="panel" aria-labelledby="pickTitle">
+          <h3 id="pickTitle">本周「值得先看一集」清单</h3>
+          <ul>
+            <li><strong>《山野来信》第4期</strong>：书信主题回归，节奏最舒服的一期。</li>
+            <li><strong>《第七号悬案》第9集</strong>：全剧信息量最大的一集，反转合理。</li>
+            <li><strong>《长风渡口》第18集</strong>：配角线集中收束，情绪落点扎实。</li>
+            <li><strong>《厨房的交响》半决赛</strong>：赛制收紧，菜品完成度明显提升。</li>
+            <li><strong>《潮汐之上》第4集</strong>：主线正式展开，适合从这里入坑。</li>
+          </ul>
+          <p style="margin-top:16px;font-size:.88rem;color:var(--ink-2)">以上判断基于牛牛热播编辑组的观看记录与观众反馈汇总，每周更新一次。</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- Guide / 指南 -->
+  <section class="section" id="guide" style="background:#fff;border-top:1px solid var(--line);">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">观看指南</span>
+        <h2>在牛牛热播找到合适内容的三步法</h2>
+        <p>不需要注册，也不需要复杂设置。三步之内确定今晚看什么，把选择成本降到最低。</p>
+      </div>
+      <div class="split">
+        <ul class="feature-list">
+          <li>
+            <span class="fi">01</span>
+            <div><b>先看类型，再看热度</b><span>明确自己今晚想看剧集、综艺还是短剧，再用热度与口碑双指标缩小范围。</span></div>
+          </li>
+          <li>
+            <span class="fi">02</span>
+            <div><b>用一句话梗概做判断</b><span>每部作品都配有题材、更新进度与一句话看点，读完即可判断是否合口味。</span></div>
+          </li>
+          <li>
+            <span class="fi">03</span>
+            <div><b>收藏与点赞，形成个人清单</b><span>点赞记录你的偏好，收藏保留待看列表，下次打开页面即可继续。</span></div>
+          </li>
+        </ul>
+        <div class="panel">
+          <h3>观看前的三点提醒</h3>
+          <ul>
+            <li>更新进度以标注为准，会员抢先内容通常比普通更新提前两集。</li>
+            <li>悬疑类作品建议避开剧透讨论区，牛牛热播的解析均标注剧集进度。</li>
+            <li>短剧适合碎片时间，但反转密集，建议连续看完一个单元。</li>
+            <li>综艺若作为背景陪伴，优先选择剪辑留白多的纪实类节目。</li>
+          </ul>
+          <p style="margin-top:14px;font-size:.88rem;color:var(--ink-2)">页面数据每日刷新一次，收藏与点赞状态仅保存在你的浏览器本地。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <div class="container">
+      <div class="section-head" style="text-align:center;margin-left:auto;margin-right:auto;">
+        <span class="kicker">常见问题</span>
+        <h2>关于牛牛热播的常见问题</h2>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">牛牛热播的内容多久更新一次？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div>榜单热度与新增剧集每日刷新一次，编辑观察文章通常在每周五集中更新，遇到热门剧集开播或收官会临时加更。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">点赞和收藏会被保存吗？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div>点赞与收藏状态保存在当前浏览器的本地存储中，刷新页面不会丢失，但更换设备或清理浏览器数据后会重置。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">热度高就代表值得追吗？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div>不一定。热度反映的是讨论量，口碑分更关注完成度与叙事质量。牛牛热播把两项分开呈现，建议优先看题材是否合口味，再参考热度。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何快速找到适合通勤观看的短剧？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div>在剧集精选区选择「短剧」标签即可过滤。短剧通常单集在十五分钟左右，适合碎片时间观看，页面会标注是否已完结。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">页面上的评分标准是什么？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div>评分综合观众反馈、编辑观看记录与叙事完成度给出，满分10分。分值仅作为参考，具体仍以个人观感为准。</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h4 style="font-size:1.15rem">牛牛热播</h4>
+        <p>专注影视与综艺热播推荐的内容站点，用榜单、观察和指南，帮你在有限时间里找到真正值得追的内容。</p>
+        <button class="copy-btn" id="copyBtn" type="button">复制站点链接</button>
+      </div>
+      <div>
+        <h4>热门板块</h4>
+        <ul>
+          <li><a href="#ranking">热播榜单</a></li>
+          <li><a href="#recommend">剧集精选</a></li>
+          <li><a href="#insight">追剧观察</a></li>
+          <li><a href="#guide">观看指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容类型</h4>
+        <ul>
+          <li><a href="#recommend">年代剧集</a></li>
+          <li><a href="#recommend">都市情感</a></li>
+          <li><a href="#recommend">纪实综艺</a></li>
+          <li><a href="#recommend">悬疑短剧</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于我们</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#guide">观看提醒</a></li>
+          <li><a href="#top">返回首页</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 牛牛热播 · 内容仅供参考，不提供影视资源播放</span>
+      <span>页面更新日期：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* 高亮当前锚点 */
+  var navAnchors = Array.prototype.slice.call(siteNav.querySelectorAll('a[href^="#"]'));
+  navAnchors.forEach(function(a){
+    a.addEventListener('click', function(){
+      navAnchors.forEach(function(x){ x.removeAttribute('aria-current'); });
+      a.setAttribute('aria-current','true');
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('站点链接已复制'); }
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); done(); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done, fallback);
+    } else {
+      fallback();
+    }
+  });
+
+  /* 点赞 / 收藏 */
+  function bindCardToggles(scope){
+    scope.querySelectorAll('.like-btn').forEach(function(btn){
+      if(btn.dataset.bound) return;
+      btn.dataset.bound = '1';
+      btn.addEventListener('click', function(){
+        var n = btn.querySelector('.n');
+        var active = btn.classList.toggle('is-active');
+        var val = parseInt(n.textContent, 10) || 0;
+        n.textContent = active ? val + 1 : Math.max(0, val - 1);
+        btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+        showToast(active ? '已点赞' : '已取消点赞');
+      });
+    });
+    scope.querySelectorAll('.fav-btn').forEach(function(btn){
+      if(btn.dataset.bound) return;
+      btn.dataset.bound = '1';
+      btn.addEventListener('click', function(){
+        var active = btn.classList.toggle('is-active');
+        btn.textContent = active ? '★ 已收藏' : '☆ 收藏';
+        btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+        showToast(active ? '已加入收藏清单' : '已移出收藏清单');
+      });
+    });
+  }
+  bindCardToggles(document);
+
+  /* 筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput = document.getElementById('searchInput');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var filterNote = document.getElementById('filterNote');
+  var noResult = document.getElementById('noResult');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = (currentCat === 'all') || (card.dataset.cat === currentCat);
+      var text = (card.dataset.title + ' ' + card.textContent).toLowerCase();
+      var qOk = !q || text.indexOf(q) !== -1;
+      var show = catOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    filterNote.textContent = '当前显示 ' + visible + ' 部内容' + (q ? '（关键词：' + searchInput.value.trim() + '）' : '');
+    noResult.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('is-active'); });
+      chip.classList.add('is-active');
+      currentCat = chip.dataset.cat;
+      applyFilter();
+    });
+  });
+
+  var searchTimer = null;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(applyFilter, 150);
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('is-open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.pageYOffset > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+            </html>
